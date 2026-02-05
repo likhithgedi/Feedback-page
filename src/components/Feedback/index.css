@@ -1,0 +1,49 @@
+.bg-container {
+  background-image: linear-gradient(to right, #ffeeee, #ffc0bb);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+}
+.card-container {
+  background-color: #ffffff;
+  height: 70%;
+  width: 50%;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.main-heading {
+  font-size: 30px;
+  color:  #0f172a;
+}
+.list-container {
+  display: flex;
+  list-style-type: none;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding-top: 40px;
+}
+
+.emoji-btn {
+  border: none;
+  background-color: transparent;
+}
+.emoji {
+  height: 70px;
+  width: 70px;
+}
+
+.name {
+  color: #1e293b;
+}
+.love-emoji {
+}
+.thank-text {
+  color: #1e293b;
+}
